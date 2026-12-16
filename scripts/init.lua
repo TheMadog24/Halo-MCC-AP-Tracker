@@ -47,11 +47,11 @@ end
 Tracker:AddLayouts("layouts/shared_items.jsonc")
 Tracker:AddLayouts("layouts/tracker.jsonc")
 Tracker:AddLayouts("layouts/broadcast.jsonc")
-Tracker:AddLayouts("layouts/Halo_CE_items.json")
-Tracker:AddLayouts("layouts/Halo_Reach_Items.json")
-Tracker:AddLayouts("layouts/Halo_2_Items.json")
-Tracker:AddLayouts("layouts/Halo_3_Items.json")
-Tracker:AddLayouts("layouts/Overview_items.json")
+Tracker:AddLayouts("layouts/Halo_CE_items.jsonc")
+Tracker:AddLayouts("layouts/Halo_Reach_Items.jsonc")
+Tracker:AddLayouts("layouts/Halo_2_Items.jsonc")
+Tracker:AddLayouts("layouts/Halo_3_Items.jsonc")
+Tracker:AddLayouts("layouts/Overview_items.jsonc")
 
 -- AutoTracking for Poptracker
 if PopVersion and PopVersion >= "0.18.0" then

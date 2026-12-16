@@ -1,16 +1,15 @@
+
 [{
         "name": "Halo: Reach",
-		"visibility_rules": ["$game_enabled|reach"],
+        "visibility_rules": ["$game_enabled|reach"],
         "children": [{
                 "name": "Noble Actual",
-                "access_rules": [
-                    //read as: progressive_2 or toggle
-                    "progressive_2",
-                    "toggle"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|1"],
+                "sections": [
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|1"]
                     }
                 ],
                 "map_locations": [{
@@ -18,17 +17,24 @@
                         "x": 199,
                         "y": 204
                     }
-
                 ]
             }, {
                 "name": "Winter Contingency",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|2"],
+                "sections": [
+                    {
+                        "name": "NOBLE Team"
+                    },
+                    {
+                        "name": "Rebels Don't Leave Plasma Burns..."
+                    },
+                    {
+                        "name": "Skeleton Crew"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|2"]
                     }
                 ],
                 "map_locations": [{
@@ -39,13 +45,24 @@
                 ]
             }, {
                 "name": "ONI: Sword Base",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|3"],
+                "sections": [
+                    {
+                        "name": "The Best Defense..."
+                    },
+                    {
+                        "name": "Get the Hell Off My Lawn!"
+                    },
+                    {
+                        "name": "Office of Naval Intelligence"
+                    },
+                    {
+                        "name": "Minimum Safe Distance"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|3"]
                     }
                 ],
                 "map_locations": [{
@@ -56,13 +73,21 @@
                 ]
             }, {
                 "name": "Nightfall",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|4"],
+                "sections": [
+                    {
+                        "name": "...Too Quiet"
+                    },
+                    {
+                        "name": "Let Sleeping Dogs Lie"
+                    },
+                    {
+                        "name": "I'll Just Leave This Here..."
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|4"]
                     }
                 ],
                 "map_locations": [{
@@ -73,13 +98,21 @@
                 ]
             }, {
                 "name": "Tip of the Spear",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|5"],
+                "sections": [
+                    {
+                        "name": "Tempest Perimeter"
+                    },
+                    {
+                        "name": "Hand Over Fist"
+                    },
+                    {
+                        "name": "The Spire"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|5"]
                     }
                 ],
                 "map_locations": [{
@@ -90,13 +123,21 @@
                 ]
             }, {
                 "name": "Long Night of Solace",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|6"],
+                "sections": [
+                    {
+                        "name": "First Floor: Aliens, Beaches, Secret Launch Stations"
+                    },
+                    {
+                        "name": "Operation: Upper Cut"
+                    },
+                    {
+                        "name": "And the Horse You Flew In On..."
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|6"]
                     }
                 ],
                 "map_locations": [{
@@ -107,13 +148,21 @@
                 ]
             }, {
                 "name": "Exodus",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|7"],
+                "sections": [
+                    {
+                        "name": "The Devil His Due"
+                    },
+                    {
+                        "name": "Too Close to the Sun"
+                    },
+                    {
+                        "name": "I Should Have Become a Watchmaker"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|7"]
                     }
                 ],
                 "map_locations": [{
@@ -124,13 +173,18 @@
                 ]
             }, {
                 "name": "New Alexandria",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|8"],
+                "sections": [
+                    {
+                        "name": "Fly by Night"
+                    },
+                    {
+                        "name": "Last One Out... Turn Out the Lights"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|8"]
                     }
                 ],
                 "map_locations": [{
@@ -141,13 +195,21 @@
                 ]
             }, {
                 "name": "The Package",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|9"],
+                "sections": [
+                    {
+                        "name": "Torch and Burn"
+                    },
+                    {
+                        "name": "Latchkey"
+                    },
+                    {
+                        "name": "This Cave is Not a Natural Formation"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|9"]
                     }
                 ],
                 "map_locations": [{
@@ -158,13 +220,24 @@
                 ]
             }, {
                 "name": "The Pillar of Autumn",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|10"],
+                "sections": [
+                    {
+                        "name": "Once More unto the Breach"
+                    },
+                    {
+                        "name": "This Town Isn't Big Enough"
+                    },
+                    {
+                        "name": "Shipbreaker"
+                    },
+                    {
+                        "name": "Keyes"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|10"]
                     }
                 ],
                 "map_locations": [{
@@ -174,31 +247,16 @@
                     }
                 ]
             }, {
-                "name": "Epilogue",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
-                        "name": "Level Complete",
-                        "item_count": 1
-                    }
-                ],
-                "map_locations": [{
-                        "map": "Halo Reach",
-                        "x": 867,
-                        "y": 664
-                    }
-                ]
-            }, {
                 "name": "Lone Wolf",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|reach|11"],
+                "sections": [
+                    {
+                        "name": "There'll be Another Time..."
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|reach]"],
+                        "visibility_rules": ["$not_final|reach|11"]
                     }
                 ],
                 "map_locations": [{
