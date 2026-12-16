@@ -62,17 +62,17 @@
                 "access_rules": ["$mission_open|ce|3"],
                 "sections": [
 					{
-                        "name": "The Truth and Reconciliation",
+                        "name": "The Truth and Reconciliation"
                     },
 					{
-                        "name": "Into the Belly of the Beast",
+                        "name": "Into the Belly of the Beast"
                     },
 					{
                         "name": "Foreign Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "Shut Up and Get Behind me... Sir",
+                        "name": "Shut Up and Get Behind me... Sir"
                     },
 					{
                         "name": "Level Complete",
@@ -91,21 +91,21 @@
                 "access_rules": ["$mission_open|ce|4"],
                 "sections": [
 					{
-                        "name": "The Silent Cartographer",
+                        "name": "The Silent Cartographer"
                     },
 					{
                         "name": "Famine Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "Its Quiet...",
+                        "name": "Its Quiet..."
                     },
 					{
                         "name": "Bandana Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "Shafted",
+                        "name": "Shafted"
                     },
 					{
                         "name": "Level Complete",
@@ -124,21 +124,21 @@
                 "access_rules": ["$mission_open|ce|5"],
                 "sections": [
 					{
-                        "name": "I Would Have Been Your Daddy...",
+                        "name": "I Would Have Been Your Daddy..."
                     },
 					{
                         "name": "Fog Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "Rolling Thunder",
+                        "name": "Rolling Thunder"
                     },
 					{
                         "name": "Malfunction Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "If I Had a Super Weapon...",
+                        "name": "If I Had a Super Weapon..."
                     },
 					{
                         "name": "Level Complete",
@@ -157,17 +157,17 @@
                 "access_rules": ["$mission_open|ce|6"],
                 "sections": [
 					{
-                        "name": "Well Enough Alone",
+                        "name": "Well Enough Alone"
                     },
 					{
                         "name": "Recession Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "The Flood",
+                        "name": "The Flood"
                     },
 					{
-                        "name": "343 Guilty Spark",
+                        "name": "343 Guilty Spark"
                     },
 					{
                         "name": "Level Complete",
@@ -186,24 +186,24 @@
                 "access_rules": ["$mission_open|ce|7"],
                 "sections": [
 					{
-                        "name": "The Library",
+                        "name": "The Library"
                     },
 					{
                         "name": "Black Eye Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "Wait, it Gets Worse!",
+                        "name": "Wait, it Gets Worse!"
                     },
 					{
                         "name": "Eye Patch Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "But I Don't Want to Ride the Elevator!",
+                        "name": "But I Don't Want to Ride the Elevator!"
                     },
 					{
-                        "name": "Fourth Floor: Tools, Guns, Keys To Super Weapons",
+                        "name": "Fourth Floor: Tools, Guns, Keys To Super Weapons"
                     },
 					{
                         "name": "Level Complete",
@@ -222,20 +222,20 @@
                 "access_rules": ["$mission_open|ce|8"],
                 "sections": [
 					{
-                        "name": "The Gun Pointed at the Head of the Universe",
+                        "name": "The Gun Pointed at the Head of the Universe"
                     },
 					{
-                        "name": "Breaking Stuff to look Tough",
+                        "name": "Breaking Stuff to look Tough"
                     },
 					{
                         "name": "Pinata Skull",
 						"visibility_rules": ["ce_skull_pickups"]
                     },
 					{
-                        "name": "The Tunnels Below",
+                        "name": "The Tunnels Below"
                     },
 					{
-                        "name": "Final Run",
+                        "name": "Final Run"
                     },
 					{
                         "name": "Level Complete",
@@ -254,13 +254,13 @@
                 "access_rules": ["$mission_open|ce|9"],
                 "sections": [
 					{
-                        "name": "Under New Management",
+                        "name": "Under New Management"
                     },
 					{
-                        "name": "Upstairs, Downstairs",
+                        "name": "Upstairs, Downstairs"
                     },
 					{
-                        "name": "The Captain",
+                        "name": "The Captain"
                     },
 					{
                         "name": "Level Complete",
@@ -279,13 +279,13 @@
                 "access_rules": ["$mission_open|ce|10"],
                 "sections": [
 					{
-                        "name": "...And the Horse You Rode in On",
+                        "name": "...And the Horse You Rode in On"
                     },
 					{
-                        "name": "Light Fuse, Run Away",
+                        "name": "Light Fuse, Run Away"
                     },
 					{
-                        "name": "Warning: Hitchhikers May Be Escaping Convicts",
+                        "name": "Warning: Hitchhikers May Be Escaping Convicts"
                     },
 					{
                         "name": "Grunt Birthday Party Skull",
