@@ -1,0 +1,55 @@
+{
+    // sets layouts for shadred items grids
+    // bigger example: https://github.com/Cyb3RGER/sm_ap_tracker/blob/main/layouts/items.json
+    "Halo_4_Skulls": {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "h_alignment": "stretch",
+        "content": [{
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [{
+                        "type": "group",
+                        "header": "Scoring Skulls",
+                        "content": {
+                            "type": "itemgrid",
+                            "item_size": "60, 60",
+                            "item_margin": "-5, -5",
+                            "item_h_alignment": "center",
+                            "item_v_alignment": "center",
+                            "h_alignment": "center",
+                            "rows": [
+                                ["Skull_4_Black_Eye", "Skull_4_Blind", "Skull_4_Catch", "Skull_4_Famine"],
+                                ["Skull_4_Fog", "Skull_4_Iron", "Skull_4_Mythic", "Skull_4_Thunderstorm"],
+                                ["Skull_4_Tilt", "Skull_4_Tough_Luck"]
+                            ]
+                        }
+                    }
+                ]
+            }, {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [{
+                        "type": "group",
+                        "header": "Non-Scoring Skulls",
+                        "content": {
+                            "type": "itemgrid",
+                            "item_size": "60, 60",
+                            "item_margin": "-5, -5",
+                            "item_h_alignment": "center",
+                            "item_v_alignment": "center",
+                            "h_alignment": "center",
+                            "rows": [
+                                ["Skull_4_Bandanna", "Skull_4_Cowbell", "Skull_4_Grunt_Birthday_Party"],
+                                ["Skull_4_IWHBYD", "Skull_4_Acrophobia"]
+                            ]
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

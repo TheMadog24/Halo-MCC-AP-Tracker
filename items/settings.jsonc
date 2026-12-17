@@ -1,8 +1,9 @@
+
 [
     // Shared Settings
     {
-        "name": "Skullsanity", 
-        "type": "consumable", 
+        "name": "Skullsanity",
+        "type": "consumable",
         "max_quantity": 3,
         "codes": "skullsanity"
     },
@@ -17,7 +18,7 @@
         "type": "toggle",
         "codes": "skull_item_mode_shared"
     },
-    
+
     // Halo CE
     {
         "name": "CE Final Mission",
@@ -35,19 +36,73 @@
         "name": "CE Skull Pickups",
         "type": "toggle",
         "codes": "ce_skull_pickups"
-    }
+    },
 
     // Halo 2
-    // TODO: Hidden slot data items for h2
+    {
+        "name": "Halo 2 Final Mission",
+        "type": "consumable",
+        "max_quantity": 15,
+        "codes": "h2_final"
+    },
+    {
+        "name": "Halo 2 Missions Required",
+        "type": "consumable",
+        "max_quantity": 14,
+        "codes": "h2_missions_required"
+    },
+    {
+        "name": "Halo 2 Skull Pickups",
+        "type": "toggle",
+        "codes": "h2_skull_pickups"
+    },
 
     // Halo 3
-    // TODO: Hidden slot data items for h3
+    {
+        "name": "Halo 3 Final Mission",
+        "type": "consumable",
+        "max_quantity": 11,
+        "codes": "h3_final"
+    },
+    {
+        "name": "Halo 3 Missions Required",
+        "type": "consumable",
+        "max_quantity": 10,
+        "codes": "h3_missions_required"
+    },
+    {
+        "name": "Halo 3 Skull Pickups",
+        "type": "toggle",
+        "codes": "h3_skull_pickups"
+    },
 
     // Halo 4
-    // TODO: Hidden slot data items for h4
+    {
+        "name": "Halo 4 Final Mission",
+        "type": "consumable",
+        "max_quantity": 10,
+        "codes": "h4_final"
+    },
+    {
+        "name": "Halo 4 Missions Required",
+        "type": "consumable",
+        "max_quantity": 9,
+        "codes": "h4_missions_required"
+    },
 
     // Halo Reach
-    // TODO: Hidden slot data items for reach
+    {
+        "name": "Reach Final Mission",
+        "type": "consumable",
+        "max_quantity": 11,
+        "codes": "reach_final"
+    },
+    {
+        "name": "Reach Missions Required",
+        "type": "consumable",
+        "max_quantity": 10,
+        "codes": "reach_missions_required"
+    }
 
     // You can find these in the repo at apworld/halo_mcc/mcc_options.py
 ]

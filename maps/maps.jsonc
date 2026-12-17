@@ -29,5 +29,11 @@
     "location_size": 30,
     "location_border_thickness": 4,
     "img": "images/maps/Halo_3.png"
+  },
+  {
+    "name": "Halo 4",
+    "location_size": 30,
+    "location_border_thickness": 4,
+    "img": "images/maps/Halo_4.png"
   }
 ]

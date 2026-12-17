@@ -24,6 +24,7 @@ Tracker:AddLocations("locations/Halo CE.jsonc")
 Tracker:AddLocations("locations/Halo Reach.jsonc")
 Tracker:AddLocations("locations/Halo 2.jsonc")
 Tracker:AddLocations("locations/Halo 3.jsonc")
+Tracker:AddLocations("locations/Halo 4.jsonc")
 
 -- Custom Items
 ScriptHost:LoadScript("scripts/custom_items/class.lua")
@@ -37,6 +38,7 @@ Tracker:AddItems("items/Halo_CE_items.jsonc")
 Tracker:AddItems("items/Halo_Reach_items.jsonc")
 Tracker:AddItems("items/Halo_2_items.jsonc")
 Tracker:AddItems("items/Halo_3_items.jsonc")
+Tracker:AddItems("items/Halo_4_items.jsonc")
 
 if not IS_ITEMS_ONLY then -- <--- use variant info to optimize loading
     -- Maps
@@ -51,6 +53,7 @@ Tracker:AddLayouts("layouts/Halo_CE_items.jsonc")
 Tracker:AddLayouts("layouts/Halo_Reach_Items.jsonc")
 Tracker:AddLayouts("layouts/Halo_2_Items.jsonc")
 Tracker:AddLayouts("layouts/Halo_3_Items.jsonc")
+Tracker:AddLayouts("layouts/Halo_4_Items.jsonc")
 Tracker:AddLayouts("layouts/Overview_items.jsonc")
 
 -- AutoTracking for Poptracker

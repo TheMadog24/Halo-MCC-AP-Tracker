@@ -1,0 +1,252 @@
+
+[
+    {
+        "name": "Halo 4",
+        "visibility_rules": ["$game_enabled|h4"],
+        "children": [{
+                "name": "Prologue",
+                "access_rules": ["$mission_open|h4|1"],
+                "sections": [
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|1"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 199,
+                        "y": 204
+                    }]
+            }, {
+                "name": "Dawn",
+                "access_rules": ["$mission_open|h4|2"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|2"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 533,
+                        "y": 204
+                    }]
+            }, {
+                "name": "Requiem",
+                "access_rules": ["$mission_open|h4|3"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "Requiem"
+                    },
+                    {
+                        "name": "A Star to Steer By"
+                    },
+                    {
+                        "name": "The Gateway"
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|3"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 867,
+                        "y": 204
+                    }]
+            }, {
+                "name": "Forerunner",
+                "access_rules": ["$mission_open|h4|4"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "Buried and Forgotten"
+                    },
+                    {
+                        "name": "Enemy of My Enemy"
+                    },
+                    {
+                        "name": "Almost Home"
+                    },
+                    {
+                        "name": "Next Stop, Certain Death"
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|4"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 1201,
+                        "y": 204
+                    }]
+            }, {
+                "name": "Infinity",
+                "access_rules": ["$mission_open|h4|5"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "Infinity"
+                    },
+                    {
+                        "name": "Reunited"
+                    },
+                    {
+                        "name": "The Gun Show"
+                    },
+                    {
+                        "name": "Shining Armor"
+                    },
+                    {
+                        "name": "Eviction Proceedings"
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|5"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 199,
+                        "y": 434
+                    }]
+            }, {
+                "name": "Reclaimer",
+                "access_rules": ["$mission_open|h4|6"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "Size Matters"
+                    },
+                    {
+                        "name": "The Gravity of the Situation"
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|6"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 533,
+                        "y": 434
+                    }]
+            }, {
+                "name": "Shutdown",
+                "access_rules": ["$mission_open|h4|7"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "Once More Unto the Breach"
+                    },
+                    {
+                        "name": "Change of Plan"
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|7"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 867,
+                        "y": 434
+                    }]
+            }, {
+                "name": "Composer",
+                "access_rules": ["$mission_open|h4|8"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "Any Landing You Can Walk Away From"
+                    },
+                    {
+                        "name": "The Composer"
+                    },
+                    {
+                        "name": "All Things Lost and Found..."
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|8"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 1201,
+                        "y": 434
+                    }]
+            }, {
+                "name": "Midnight",
+                "access_rules": ["$mission_open|h4|9"],
+                "sections": [
+                    {
+                        "name": "Mission Start"
+                    },
+                    {
+                        "name": "One Last Shot"
+                    },
+                    {
+                        "name": "From the Cradle..."
+                    },
+                    {
+                        "name": "...To the Grave"
+                    },
+                    {
+                        "name": "Old Friends"
+                    },
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|9"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 533,
+                        "y": 664
+                    }]
+            }, {
+                "name": "Epilogue",
+                "access_rules": ["$mission_open|h4|10"],
+                "sections": [
+                    {
+                        "name": "Level Complete",
+                        "access_rules": ["[$skulls_ok|h4]"],
+                        "visibility_rules": ["$not_final|h4|10"]
+                    }
+                ],
+                "map_locations": [{
+                        "map": "Halo 4",
+                        "x": 867,
+                        "y": 664
+                    }]
+            }
+        ]
+    }
+]

@@ -1,355 +1,514 @@
-[{
+
+[
+    {
         "name": "Overview",
-        "children": [{
+        "children": [
+            {
                 "name": "Halo CE",
-				"visibility_rules": ["$game_enabled|ce"],
-                "sections": [{
+                "visibility_rules": [
+                    "$game_enabled|ce"
+                ],
+                "sections": [
+                    {
                         "name": "The Pillar of Autumn",
                         "ref": "Halo CE/The Pillar of Autumn/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "Halo",
                         "ref": "Halo CE/Halo/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "The Truth and Reconciliation",
                         "ref": "Halo CE/The Truth and Reconciliation/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "The Silent Cartographer",
                         "ref": "Halo CE/The Silent Cartographer/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "Assault on the Control Room",
                         "ref": "Halo CE/Assault on the Control Room/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "343 Guilty Spark",
                         "ref": "Halo CE/343 Guilty Spark/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "The Library",
                         "ref": "Halo CE/The Library/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "Two Betrayals",
                         "ref": "Halo CE/Two Betrayals/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "Keyes",
                         "ref": "Halo CE/Keyes/Level Complete"
-                    }, {
+                    },
+                    {
                         "name": "The Maw",
                         "ref": "Halo CE/The Maw/Level Complete"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 52,
                         "y": 552
                     }
                 ]
-            }, {
+            },
+            {
                 "name": "HALO: CE Skull Locations",
-				"visibility_rules": ["ce_skull_pickups"],
-                "sections": [{
+                "visibility_rules": [
+                    "ce_skull_pickups"
+                ],
+                "sections": [
+                    {
                         "name": "Iron",
-						"ref": "Halo CE/The Pillar of Autumn/Iron Skull"
-                    }, {
+                        "ref": "Halo CE/The Pillar of Autumn/Iron Skull"
+                    },
+                    {
                         "name": "Mythic",
-						"ref": "Halo CE/Halo/Mythic Skull"
-                    }, {
+                        "ref": "Halo CE/Halo/Mythic Skull"
+                    },
+                    {
                         "name": "Boom",
-						"ref": "Halo CE/Halo/Boom Skull"
-                    }, {
+                        "ref": "Halo CE/Halo/Boom Skull"
+                    },
+                    {
                         "name": "Foreign",
-						"ref": "Halo CE/The Truth and Reconciliation/Foreign Skull"
-                    }, {
+                        "ref": "Halo CE/The Truth and Reconciliation/Foreign Skull"
+                    },
+                    {
                         "name": "Famine",
-						"ref": "Halo CE/The Silent Cartographer/Famine Skull"
-                    }, {
+                        "ref": "Halo CE/The Silent Cartographer/Famine Skull"
+                    },
+                    {
                         "name": "Bandana",
-						"ref": "Halo CE/The Silent Cartographer/Bandana Skull"
-                    }, {
+                        "ref": "Halo CE/The Silent Cartographer/Bandana Skull"
+                    },
+                    {
                         "name": "Fog",
-						"ref": "Halo CE/Assault on the Control Room/Fog Skull"
-                    }, {
+                        "ref": "Halo CE/Assault on the Control Room/Fog Skull"
+                    },
+                    {
                         "name": "Malfunction",
-						"ref": "Halo CE/Assault on the Control Room/Malfunction Skull"
-                    }, {
+                        "ref": "Halo CE/Assault on the Control Room/Malfunction Skull"
+                    },
+                    {
                         "name": "Recession",
-						"ref": "Halo CE/343 Guilty Spark/Recession Skull"
-                    }, {
+                        "ref": "Halo CE/343 Guilty Spark/Recession Skull"
+                    },
+                    {
                         "name": "Black Eye",
-						"ref": "Halo CE/The Library/Black Eye Skull"
-                    }, {
+                        "ref": "Halo CE/The Library/Black Eye Skull"
+                    },
+                    {
                         "name": "Eye Patch",
-						"ref": "Halo CE/The Library/Eye Patch Skull"
-                    }, {
+                        "ref": "Halo CE/The Library/Eye Patch Skull"
+                    },
+                    {
                         "name": "Pinata",
-						"ref": "Halo CE/Two Betrayals/Pinata Skull"
-                    }, {
+                        "ref": "Halo CE/Two Betrayals/Pinata Skull"
+                    },
+                    {
                         "name": "Grunt Birthday Party",
-						"ref": "Halo CE/The Maw/Grunt Birthday Party Skull"
+                        "ref": "Halo CE/The Maw/Grunt Birthday Party Skull"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 52,
                         "y": 600
                     }
                 ]
-            }, {
+            },
+            {
                 "name": "HALO: REACH",
-				"visibility_rules": ["game_enabled|reach"],
-                "sections": [{
+                "visibility_rules": [
+                    "$game_enabled|reach"
+                ],
+                "sections": [
+                    {
                         "name": "Noble Actual",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/Noble Actual/Level Complete"
+                    },
+                    {
                         "name": "Winter Contingency",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/Winter Contingency/Level Complete"
+                    },
+                    {
                         "name": "ONI: Sword Base",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/ONI: Sword Base/Level Complete"
+                    },
+                    {
                         "name": "Nightfall",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/Nightfall/Level Complete"
+                    },
+                    {
                         "name": "Tip of the Spear",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/Tip of the Spear/Level Complete"
+                    },
+                    {
                         "name": "Long Night of Solace",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/Long Night of Solace/Level Complete"
+                    },
+                    {
                         "name": "Exodus",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/Exodus/Level Complete"
+                    },
+                    {
                         "name": "New Alexandria",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/New Alexandria/Level Complete"
+                    },
+                    {
                         "name": "The Package",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/The Package/Level Complete"
+                    },
+                    {
                         "name": "The Pillar of Autumn",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo: Reach/The Pillar of Autumn/Level Complete"
+                    },
+                    {
                         "name": "Lone Wolf",
-                        "item_count": 1
+                        "ref": "Halo: Reach/Lone Wolf/Level Complete"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 438,
                         "y": 552
                     }
                 ]
-            }, {
+            },
+            {
                 "name": "HALO 2",
-				"visibility_rules": ["game_enabled|h2"],
-                "sections": [{
+                "visibility_rules": [
+                    "$game_enabled|h2"
+                ],
+                "sections": [
+                    {
                         "name": "The Heretic",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/The Heretic/Level Complete"
+                    },
+                    {
                         "name": "The Armory",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/The Armory/Level Complete"
+                    },
+                    {
                         "name": "Cairo Station",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Cairo Station/Level Complete"
+                    },
+                    {
                         "name": "Outskirts",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Outskirts/Level Complete"
+                    },
+                    {
                         "name": "Metropolis",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Metropolis/Level Complete"
+                    },
+                    {
                         "name": "The Arbiter",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/The Arbiter/Level Complete"
+                    },
+                    {
                         "name": "The Oracle",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/The Oracle/Level Complete"
+                    },
+                    {
                         "name": "Delta Halo",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Delta Halo/Level Complete"
+                    },
+                    {
                         "name": "Regret",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Regret/Level Complete"
+                    },
+                    {
                         "name": "Sacred Icon",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Sacred Icon/Level Complete"
+                    },
+                    {
                         "name": "Quarantine Zone",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Quarantine Zone/Level Complete"
+                    },
+                    {
                         "name": "Gravemind",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Gravemind/Level Complete"
+                    },
+                    {
                         "name": "Uprising",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Uprising/Level Complete"
+                    },
+                    {
                         "name": "High Charity",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/High Charity/Level Complete"
+                    },
+                    {
                         "name": "The Great Journey",
-                        "item_count": 1
+                        "ref": "Halo 2/The Great Journey/Level Complete"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 825,
                         "y": 552
                     }
                 ]
-            }, {
+            },
+            {
                 "name": "HALO 2 Skull Locations",
-				"visibility_rules": ["h2_skull_pickups"],
-                "sections": [{
+                "visibility_rules": [
+                    "h2_skull_pickups"
+                ],
+                "sections": [
+                    {
                         "name": "That's Just... Wrong",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/The Armory/That's Just... Wrong Skull"
+                    },
+                    {
                         "name": "Thunderstorm",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Cairo Station/Thunderstorm Skull"
+                    },
+                    {
                         "name": "Blind",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Outskirts/Blind Skull"
+                    },
+                    {
                         "name": "IWHBYD",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Outskirts/IWHBYD Skull"
+                    },
+                    {
                         "name": "Catch",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Metropolis/Catch Skull"
+                    },
+                    {
                         "name": "Grunt Birthday Party",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/The Arbiter/Grunt Birthday Party Skull"
+                    },
+                    {
                         "name": "Famine",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/The Oracle/Famine Skull"
+                    },
+                    {
                         "name": "Envy",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Delta Halo/Envy Skull"
+                    },
+                    {
                         "name": "Assassins",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Regret/Assassins Skull"
+                    },
+                    {
                         "name": "Mythic",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Sacred Icon/Mythic Skull"
+                    },
+                    {
                         "name": "Sputnik",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Quarantine Zone/Sputnik Skull"
+                    },
+                    {
                         "name": "Anger",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Gravemind/Anger Skull"
+                    },
+                    {
                         "name": "Ghost",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/Uprising/Ghost Skull"
+                    },
+                    {
                         "name": "Iron",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 2/High Charity/Iron Skull"
+                    },
+                    {
                         "name": "Black Eye",
-                        "item_count": 1
+                        "ref": "Halo 2/The Great Journey/Black Eye Skull"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 825,
                         "y": 600
                     }
                 ]
-            }, {
+            },
+            {
                 "name": "HALO 3",
-				"visibility_rules": ["game_enabled|h3"],
-                "sections": [{
+                "visibility_rules": [
+                    "$game_enabled|h3"
+                ],
+                "sections": [
+                    {
                         "name": "Arrival",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Arrival/Level Complete"
+                    },
+                    {
                         "name": "Sierra 117",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Sierra 117/Level Complete"
+                    },
+                    {
                         "name": "Crow's Nest",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Crow's Nest/Level Complete"
+                    },
+                    {
                         "name": "Tsavo Highway",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Tsavo Highway/Level Complete"
+                    },
+                    {
                         "name": "The Storm",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Storm/Level Complete"
+                    },
+                    {
                         "name": "Floodgate",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Floodgate/Level Complete"
+                    },
+                    {
                         "name": "The Ark",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Ark/Level Complete"
+                    },
+                    {
                         "name": "The Covenant",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Covenant/Level Complete"
+                    },
+                    {
                         "name": "Cortana",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Cortana/Level Complete"
+                    },
+                    {
                         "name": "Halo",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Halo/Level Complete"
+                    },
+                    {
                         "name": "Epilogue",
-                        "item_count": 1
+                        "ref": "Halo 3/Epilogue/Level Complete"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 1211,
                         "y": 552
                     }
                 ]
-            }, {
+            },
+            {
                 "name": "HALO 3 Skull Locations",
-				"visibility_rules": ["h3_skull_pickups"],
-                "sections": [{
+                "visibility_rules": [
+                    "h3_skull_pickups"
+                ],
+                "sections": [
+                    {
                         "name": "Blind",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Sierra 117/Blind Skull"
+                    },
+                    {
                         "name": "Iron",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Sierra 117/Iron Skull"
+                    },
+                    {
                         "name": "Blackeye",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Crow's Nest/Black Eye Skull"
+                    },
+                    {
                         "name": "Grunt Birthday Party",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Crow's Nest/Grunt Birthday Party Skull"
+                    },
+                    {
                         "name": "Tough Luck",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Tsavo Highway/Tough Luck Skull"
+                    },
+                    {
                         "name": "Catch",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Storm/Catch Skull"
+                    },
+                    {
                         "name": "Fog",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Floodgate/Fog Skull"
+                    },
+                    {
                         "name": "Famine",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Ark/Famine Skull"
+                    },
+                    {
                         "name": "Cowbell",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Ark/Cowbell Skull"
+                    },
+                    {
                         "name": "Thunderstorm",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Covenant/Thunderstorm Skull"
+                    },
+                    {
                         "name": "IWHBYD",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/The Covenant/IWHBYD Skull"
+                    },
+                    {
                         "name": "Tilt",
-                        "item_count": 1
-                    }, {
+                        "ref": "Halo 3/Cortana/Tilt Skull"
+                    },
+                    {
                         "name": "Mythic",
-                        "item_count": 1
+                        "ref": "Halo 3/Halo/Mythic Skull"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 1211,
                         "y": 600
                     }
                 ]
-            }, {
+            },
+            {
                 "name": "HALO 4",
-				"visibility_rules": ["game_enabled|h4"],
-                "sections": [{
-                        "name": "Example Section 1",
-                        "item_count": 1
+                "visibility_rules": [
+                    "$game_enabled|h4"
+                ],
+                "sections": [
+                    {
+                        "name": "Prologue",
+                        "ref": "Halo 4/Prologue/Level Complete"
+                    },
+                    {
+                        "name": "Dawn",
+                        "ref": "Halo 4/Dawn/Level Complete"
+                    },
+                    {
+                        "name": "Requiem",
+                        "ref": "Halo 4/Requiem/Level Complete"
+                    },
+                    {
+                        "name": "Forerunner",
+                        "ref": "Halo 4/Forerunner/Level Complete"
+                    },
+                    {
+                        "name": "Infinity",
+                        "ref": "Halo 4/Infinity/Level Complete"
+                    },
+                    {
+                        "name": "Reclaimer",
+                        "ref": "Halo 4/Reclaimer/Level Complete"
+                    },
+                    {
+                        "name": "Shutdown",
+                        "ref": "Halo 4/Shutdown/Level Complete"
+                    },
+                    {
+                        "name": "Composer",
+                        "ref": "Halo 4/Composer/Level Complete"
+                    },
+                    {
+                        "name": "Midnight",
+                        "ref": "Halo 4/Midnight/Level Complete"
+                    },
+                    {
+                        "name": "Epilogue",
+                        "ref": "Halo 4/Epilogue/Level Complete"
                     }
                 ],
-                "map_locations": [{
+                "map_locations": [
+                    {
                         "map": "Overview",
                         "x": 1984,
                         "y": 552
