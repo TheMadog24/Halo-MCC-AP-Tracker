@@ -1,233 +1,296 @@
+
 [{
         "name": "Halo 3",
+        "visibility_rules": ["$game_enabled|h3"],
         "children": [{
                 "name": "Arrival",
-                "access_rules": [
-                    //read as: progressive_2 or toggle
-                    "progressive_2",
-                    "toggle"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|1"],
+                "sections": [
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|1"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 199,
                         "y": 204
-                    }
-
-                ]
+                    }]
             }, {
                 "name": "Sierra 117",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|2"],
+                "sections": [
+                    {
+                        "name": "Walk It Off"
+                    },
+                    {
                         "name": "Blind Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Charlie Foxtrot"
+                    },
+                    {
+                        "name": "Quid Pro Quo"
+                    },
+                    {
                         "name": "Iron Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|2"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 533,
                         "y": 204
-                    }
-                ]
+                    }]
             }, {
                 "name": "Crow's Nest",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
-                        "name": "Blackeye Skull",
-                        "item_count": 1
-                    }, {
+                "access_rules": ["$mission_open|h3|3"],
+                "sections": [
+                    {
+                        "name": "Know Your Role..."
+                    },
+                    {
+                        "name": "Black Eye Skull",
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Gift with Purchase"
+                    },
+                    {
                         "name": "Grunt Birthday Party Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Last One Out, Get the Lights"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|3"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 867,
                         "y": 204
-                    }
-                ]
+                    }]
             }, {
                 "name": "Tsavo Highway",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|4"],
+                "sections": [
+                    {
+                        "name": "Full Contact Safari"
+                    },
+                    {
                         "name": "Tough Luck Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "The Broken Path"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|4"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 1201,
                         "y": 204
-                    }
-                ]
+                    }]
             }, {
                 "name": "The Storm",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|5"],
+                "sections": [
+                    {
+                        "name": "Ghost Town"
+                    },
+                    {
                         "name": "Catch Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Judgment"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|5"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 199,
                         "y": 434
-                    }
-                ]
+                    }]
             }, {
                 "name": "Floodgate",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|6"],
+                "sections": [
+                    {
+                        "name": "It Followed Me Home"
+                    },
+                    {
                         "name": "Fog Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Shadow of Intent"
+                    },
+                    {
+                        "name": "Infinite Devil Machine"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|6"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 533,
                         "y": 434
-                    }
-                ]
+                    }]
             }, {
                 "name": "The Ark",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|7"],
+                "sections": [
+                    {
+                        "name": "Installation 00"
+                    },
+                    {
                         "name": "Famine Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Forward Unto Dawn"
+                    },
+                    {
+                        "name": "Real Men Don't Read Maps"
+                    },
+                    {
                         "name": "Cowbell Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|7"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 867,
                         "y": 434
-                    }
-                ]
+                    }]
             }, {
                 "name": "The Covenant",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|8"],
+                "sections": [
+                    {
+                        "name": "Trident"
+                    },
+                    {
+                        "name": "If You Want it Done Right..."
+                    },
+                    {
                         "name": "Thunderstorm Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Journey's End"
+                    },
+                    {
+                        "name": "Revelation"
+                    },
+                    {
                         "name": "IWHBYD Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|8"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 1201,
                         "y": 434
-                    }
-                ]
+                    }]
             }, {
                 "name": "Cortana",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|9"],
+                "sections": [
+                    {
+                        "name": "Rampant"
+                    },
+                    {
                         "name": "Tilt Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "Nor Hell a Fury..."
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|9"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 199,
                         "y": 664
-                    }
-                ]
+                    }]
             }, {
                 "name": "Halo",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|10"],
+                "sections": [
+                    {
+                        "name": "Full Circle"
+                    },
+                    {
                         "name": "Mythic Skull",
-                        "item_count": 1
-                    }, {
+                        "visibility_rules": ["h3_skull_pickups"]
+                    },
+                    {
+                        "name": "The Way the World Ends"
+                    },
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|10"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 533,
                         "y": 664
-                    }
-                ]
+                    }]
             }, {
                 "name": "Epilogue",
-                "access_rules": [
-                    //read as: progressive_toggle_2 and has more than 4 consumable
-                    "progressive_toggle_2, $has_more_then_n_consumable|4"
-                ],
-                "sections": [{
+                "access_rules": ["$mission_open|h3|11"],
+                "sections": [
+                    {
                         "name": "Level Complete",
-                        "item_count": 1
+                        "access_rules": ["[$skulls_ok|h3]"],
+                        "visibility_rules": ["$not_final|h3|11"]
                     }
                 ],
                 "map_locations": [{
                         "map": "Halo 3",
                         "x": 867,
                         "y": 664
-                    }
-                ]
+                    }]
             }
         ]
     }
