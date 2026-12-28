@@ -2,8 +2,8 @@
   // for more info on the manifest check: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#manifest
   "name": "Halo MCC AP Tracker",
   "game_name": "Halo The Master Chief Collection",
-  "package_version": "0.0.0.1",
-  "package_uid": "template_pack",
+  "package_version": "0.1.0-beta.1",
+  "package_uid": "halo_mcc_ap_pop_tracker",
   // enables SNES memory autotracking interface - remove/change if not needed
   "platform": "ap",
   "author": "Madog24",
