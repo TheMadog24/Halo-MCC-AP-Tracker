@@ -1,0 +1,41 @@
+
+name: Feature Request
+description: Suggest an idea or improvement for the Halo MCC AP Tracker.
+title: "[Feature Request]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Is your feature request related to a problem? (Optional)
+      description: A clear and concise description of what the problem is.
+      placeholder: I'm always frustrated when/I'm confused about...
+    validations:
+      required: false
+
+  - type: textarea
+    id: feature_description
+    attributes:
+      label: Describe the Feature
+      description: A clear and concise description of what you want to happen.
+      placeholder: Describe the feature you'd like to see...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Describe Alternatives
+      description: A clear and concise description of any alternative solutions or features you've considered.
+      placeholder: Describe any alternatives you've considered...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context (Optional)
+      description: Add any other context, screenshots, or examples about the feature request here.
+    validations:
+      required: false
