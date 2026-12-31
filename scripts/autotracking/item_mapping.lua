@@ -23,7 +23,61 @@ ITEM_MAPPING = {
 	[109000] = { { "ce_access_9", "toggle" } },
 	[110000] = { { "ce_access_10", "toggle" } },
 	
-	-- Reach
+	-- Halo 2 Access
+	[201000] = { { "h2_access_1", "toggle" } },
+	[202000] = { { "h2_access_2", "toggle" } },
+	[203000] = { { "h2_access_3", "toggle" } },
+	[204000] = { { "h2_access_4", "toggle" } },
+	[205000] = { { "h2_access_5", "toggle" } },
+	[206000] = { { "h2_access_6", "toggle" } },
+	[207000] = { { "h2_access_7", "toggle" } },
+	[208000] = { { "h2_access_8", "toggle" } },
+	[209000] = { { "h2_access_9", "toggle" } },
+	[210000] = { { "h2_access_10", "toggle" } },
+	[211000] = { { "h2_access_11", "toggle" } },
+	[212000] = { { "h2_access_12", "toggle" } },
+	[213000] = { { "h2_access_13", "toggle" } },
+	[214000] = { { "h2_access_14", "toggle" } },
+	[215000] = { { "h2_access_15", "toggle" } },
+
+	-- Halo 3 Access
+	[301000] = { { "h3_access_1", "toggle" } },
+	[302000] = { { "h3_access_2", "toggle" } },
+	[303000] = { { "h3_access_3", "toggle" } },
+	[304000] = { { "h3_access_4", "toggle" } },
+	[305000] = { { "h3_access_5", "toggle" } },
+	[306000] = { { "h3_access_6", "toggle" } },
+	[307000] = { { "h3_access_7", "toggle" } },
+	[308000] = { { "h3_access_8", "toggle" } },
+	[309000] = { { "h3_access_9", "toggle" } },
+	[310000] = { { "h3_access_10", "toggle" } },
+	[311000] = { { "h3_access_11", "toggle" } },
+
+	-- Halo 4 Access
+	[401000] = { { "h4_access_1", "toggle" } },
+	[402000] = { { "h4_access_2", "toggle" } },
+	[403000] = { { "h4_access_3", "toggle" } },
+	[404000] = { { "h4_access_4", "toggle" } },
+	[405000] = { { "h4_access_5", "toggle" } },
+	[406000] = { { "h4_access_6", "toggle" } },
+	[407000] = { { "h4_access_7", "toggle" } },
+	[408000] = { { "h4_access_8", "toggle" } },
+	[409000] = { { "h4_access_9", "toggle" } },
+	[410000] = { { "h4_access_10", "toggle" } },
+
+	-- Halo Reach Access
+	[601000] = { { "reach_access_1", "toggle" } },
+	[602000] = { { "reach_access_2", "toggle" } },
+	[603000] = { { "reach_access_3", "toggle" } },
+	[604000] = { { "reach_access_4", "toggle" } },
+	[605000] = { { "reach_access_5", "toggle" } },
+	[606000] = { { "reach_access_6", "toggle" } },
+	[607000] = { { "reach_access_7", "toggle" } },
+	[608000] = { { "reach_access_8", "toggle" } },
+	[609000] = { { "reach_access_9", "toggle" } },
+	[610000] = { { "reach_access_10", "toggle" } },
+	[611000] = { { "reach_access_11", "toggle" } },
+
 
 	-- TODO: H2, H3, REACH, H4 mission access items
 
