@@ -3,7 +3,7 @@
         {
             "package_version": "0.1.0-beta.2",
             "download_url": "https://github.com/TheMadog24/Halo-MCC-AP-Tracker/releases/download/v0.1.0-beta.2/Halo-MCC-AP-Tracker_0.1.0-beta.2.zip",
-            "sha256": "659E6D3B2C0467FE94806344B6466875A53D0E1D7CB18586BE9AC787BBF78893",
+            "sha256": "85AD0DEBACA6E3A40521CF7A2A3D82A217B9B5D96350C6E6A5D6347B882C16EF",
             "changelog": [
                 "Added mission Access item tracking for Halo 2, Halo 3, Halo 4, and Halo Reach.",
                 "Completed mission Access item mappings for all five supported games."
